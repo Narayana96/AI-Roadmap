@@ -1,0 +1,224 @@
+{
+  "main": {
+    "id": "acb54738cf2743d4",
+    "type": "split",
+    "children": [
+      {
+        "id": "831146d868db600d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4912fa72605d2472",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00-Dashboard/00-AI-Roadmap-Dashboard.md",
+                "mode": "source",
+                "source": false
+              },
+              "pinned": true,
+              "icon": "lucide-file",
+              "title": "00-AI-Roadmap-Dashboard"
+            }
+          },
+          {
+            "id": "dbb79921ac2acc7a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00-Dashboard/00-AI-Roadmap-Dashboard.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "00-AI-Roadmap-Dashboard"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "c27a08aeef744391",
+    "type": "split",
+    "children": [
+      {
+        "id": "08eca22e470daa0e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4f81a2bd467d27df",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "17de813e5eadeb92",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "d55cd8cc0600f700",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "c40131946d18b9ec",
+    "type": "split",
+    "children": [
+      {
+        "id": "cbb37377ec38afec",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e24064efc846c632",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "01-Weeks/01-Weeks/Week-01-LinearAlgebra.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Week-01-LinearAlgebra"
+            }
+          },
+          {
+            "id": "ad0f1af410344e81",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "01-Weeks/01-Weeks/Week-01-LinearAlgebra.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Week-01-LinearAlgebra"
+            }
+          },
+          {
+            "id": "2bf497e4a00bd25c",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "30de9b9d9e5b1580",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "01-Weeks/01-Weeks/Week-01-LinearAlgebra.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Week-01-LinearAlgebra"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian42-brat:BRAT": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "dbb79921ac2acc7a",
+  "lastOpenFiles": [
+    "06-Resources/Notes/Linear algebra/complete_linear_algebra_concepts.md",
+    "01-Weeks/Week-01/Week-01-LinearAlgebra.md",
+    "06-Resources/Notes/Linear algebra/linear_independence_span_basis.md",
+    "06-Resources/Notes/Linear algebra/inner_products_norms_complete (1).md",
+    "06-Resources/Notes/Linear algebra/inner_products_norms_complete (3).md",
+    "06-Resources/Notes/Linear algebra/linear_independence_span_basis (2).md",
+    "06-Resources/Notes/Linear algebra/vector_basis_ml_applications.md",
+    "06-Resources/Notes/Linear algebra/linear_independence_span_basis (1).md",
+    "00-Dashboard/01-ai_engineer_roadmap.md",
+    "00-Dashboard/00-AI-Roadmap-Dashboard.md",
+    "06-Resources/Notes/Linear algebra/inner_products_norms_complete (2).md",
+    "07-Daily-Logs/Day-01-Vector-Spaces-Foundation.md",
+    "06-Resources/books/linear-algebra/Introduction to Linear Algebra 6th edition_02.pdf",
+    "06-Resources/books/linear-algebra/Interactive Linear Algebra textbook.pdf",
+    "00-Dashboard/ai_engineer_roadmap.md",
+    "06-Resources/Notes/Linear algebra",
+    "06-Resources/Notes",
+    "06-Resources/books/linear-algebra/Linear Algebra for Data Science.pdf",
+    "06-Resources/books/linear-algebra/Linear Algebra Done Right by Sheldon Axler.pdf",
+    "Templates/Template-BlogPost.md",
+    "Untitled.base",
+    "2025-10-14.md",
+    "06-Resources/books/linear-algebra",
+    "06-Resources/books",
+    "Templates/Template-Daily.md",
+    "01-Weeks/Week-01",
+    "Week-01-LinearAlgebra.md",
+    "Templates/Template-Paper.md",
+    "Templates/Template-Project.md",
+    "Templates/Template-Weekly.md"
+  ]
+}
